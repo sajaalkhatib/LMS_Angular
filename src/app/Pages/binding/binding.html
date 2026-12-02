@@ -1,0 +1,29 @@
+<!-- Interpolation -->
+<!-- <h2>Student Name: {{ StdName }}</h2>
+<p>Age: {{ age }}</p>
+<p>Course: {{ course }}</p> -->
+
+<!-- Property Binding -->
+<img [src]="imgUrl" alt="Logo" width="100" />
+<button [disabled]="isDisabled" (click)="handleCount()"> Enroll Now</button>
+
+<p>Click Count: {{ clickcount }}</p>
+
+
+<!-- Two-way Binding (import:From moudlw --??Directive ngModel) -->
+
+<!-- <input type="text" value="{{StdName}}" (change)="handleChange($event)"/> -->
+<input type="text" [(ngModel)]="Email"/>
+<input type="number" [(ngModel)]="salary"/>
+<input type="text" [(ngModel)]="course"/>
+<input type="text" [(ngModel)]="StdName" (ngModelChange)="handleChange($event)" />
+
+<button (click)="Clear()">Clear</button>
+
+<p>Student Name: {{ StdName }}</p>
+<p>Email: {{ Email }}</p>
+<p> Annual Salary: {{ salary*12 }}</p>
+<p>Course: {{ course }}</p>
+
+<input #myInput type="text" placeholder="Enter your name" />
+<button (click)="myInput.focus()">Focus Input</button>
