@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { NgClass, NgStyle } from '@angular/common';
 export interface Course {
   id: number;
   name: string;
@@ -10,7 +9,7 @@ export interface Course {
 
 @Component({
   selector: 'app-feature',
-  imports: [NgClass, NgStyle],
+  imports: [],
   templateUrl: './feature.html',
   styleUrl: './feature.css',
 })

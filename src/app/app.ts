@@ -1,5 +1,4 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { Header } from './Layout/header/header';
 import { Footer } from './Layout/footer/footer';
 import { Home } from './Pages/home/home';
@@ -9,19 +8,13 @@ import { Pricing } from './Pages/pricing/pricing';
 import { Contact } from './Pages/contact/contact';
 import { Clients } from './Pages/clients/clients';
 import { Binding } from './Pages/binding/binding';
-import { FormsModule } from '@angular/forms';
 
-//decorator
 @Component({
-  imports: [Header, Footer, Home, Feature, About, Pricing, Contact, Clients, Binding,FormsModule],
+  imports: [Header, Footer, Home, Feature, About, Pricing, Contact, Clients, Binding],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
-
 export class App {
   protected readonly title = signal('Dalil_Academy');
-
-
-
 }
